@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Wanderly</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">Wanderly</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <form id="searchForm" class="search-bar" role="search">
+        <label for="searchInput" class="sr-only">Search destinations</label>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search beaches, temples, or countries..."
+          autocomplete="off"
+        />
+        <button type="submit" id="searchBtn" class="btn btn-primary">Search</button>
+        <button type="button" id="resetBtn" class="btn btn-secondary">Clear</button>
+      </form>
+    </nav>
+  </header>
+
+  <main class="container page-content">
+    <section class="page-banner">
+      <h1>About Wanderly</h1>
+      <p class="lead">
+        We help travelers discover clear, practical destination ideas across beaches,
+        temples, and countries without overwhelming clutter.
+      </p>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-card">
+        <h2>Our Mission</h2>
+        <p>
+          Every trip starts with inspiration. Wanderly organizes travel ideas into clear
+          categories—coastal retreats, sacred landmarks, and full-country highlights—so
+          you can compare places quickly and start planning with confidence.
+        </p>
+      </div>
+      <div class="info-card">
+        <h2>How We Curate</h2>
+        <p>
+          We focus on destinations known for distinct atmosphere, cultural significance,
+          and visual character, pairing concise travel notes with real photography and
+          instant search filtering.
+        </p>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <h2>Meet the Team</h2>
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Maya Lin</h3>
+          <p class="role">Founder &amp; Itinerary Curator</p>
+          <p>Specializes in slow travel routes, coastal getaways, and regional food guides.</p>
+        </div>
+        <div class="team-card">
+          <h3>Tariq Al-Mansoor</h3>
+          <p class="role">Cultural &amp; Heritage Editor</p>
+          <p>Researches historic temples, architecture, and respectful visitor etiquette.</p>
+        </div>
+        <div class="team-card">
+          <h3>Hannah Kowalski</h3>
+          <p class="role">Frontend &amp; Experience Lead</p>
+          <p>Builds fast, accessible web interfaces for seamless destination discovery.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Wanderly Travel Recommendations. Built for GitHub Pages.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderly — Travel Recommendation Web Application</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="index.html" class="brand">Wanderly</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <form id="searchForm" class="search-bar" role="search">
+        <label for="searchInput" class="sr-only">Search destinations</label>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search beaches, temples, or countries..."
+          autocomplete="off"
+        />
+        <button type="submit" id="searchBtn" class="btn btn-primary">Search</button>
+        <button type="button" id="resetBtn" class="btn btn-secondary">Clear</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Discover Your Next Unforgettable Journey</h1>
+        <p class="hero-intro">
+          Explore curated recommendations across sun-drenched beaches, ancient temples, and
+          iconic countries. Search by keyword or browse featured destinations tailored to
+          every travel style.
+        </p>
+        <div class="hero-actions">
+          <a href="#recommendations" class="btn btn-primary">Explore Recommendations</a>
+          <a href="about.html" class="btn btn-outline">About Wanderly</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="searchResultsSection" class="results-section hidden" aria-live="polite">
+      <div class="section-header">
+        <h2 id="resultsHeading">Search Results</h2>
+        <p id="resultsMeta" class="muted"></p>
+      </div>
+      <div id="searchResultsGrid" class="cards-grid"></div>
+    </section>
+
+    <section id="recommendations" class="container">
+      <div class="section-header">
+        <h2>Featured Travel Recommendations</h2>
+        <p class="muted">Beaches, temples, and countries curated with two views per category.</p>
+      </div>
+
+      <!-- Beaches (2 images) -->
+      <article id="beaches" class="category-block">
+        <div class="category-header">
+          <h3>Beaches</h3>
+          <span class="badge">Coastal Escapes</span>
+        </div>
+        <p class="category-desc">
+          Relax along turquoise lagoons and soft white sands ideal for snorkeling, coastal walks, and sunsets.
+        </p>
+        <div class="two-image-grid">
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+              alt="Tropical white sand beach with clear turquoise ocean waves under a bright sky"
+            />
+            <figcaption>
+              <strong>Navagio &amp; Turquoise Bays</strong>
+              <span>Crystal-clear waters and calm shoreline views.</span>
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80"
+              alt="Golden sunset over a sandy beach with gentle ocean surf"
+            />
+            <figcaption>
+              <strong>Golden Hour Coastlines</strong>
+              <span>Warm coastal horizons and peaceful evening tides.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Temples (2 images) -->
+      <article id="temples" class="category-block">
+        <div class="category-header">
+          <h3>Temples</h3>
+          <span class="badge">Sacred Heritage</span>
+        </div>
+        <p class="category-desc">
+          Step into centuries of architecture, tranquil courtyards, and cultural traditions across Asia.
+        </p>
+        <div class="two-image-grid">
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=80"
+              alt="Traditional vermilion temple gate and stone pathway surrounded by trees"
+            />
+            <figcaption>
+              <strong>Fushimi &amp; Shrine Pathways</strong>
+              <span>Iconic gates and serene forest approaches.</span>
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=80"
+              alt="Ornate golden temple roofs and intricate architecture in daylight"
+            />
+            <figcaption>
+              <strong>Golden Heritage Sanctuaries</strong>
+              <span>Detailed carvings, spires, and historic courtyards.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Country Recommendations (2 images) -->
+      <article id="countries" class="category-block">
+        <div class="category-header">
+          <h3>Country Recommendations</h3>
+          <span class="badge">Destination Spotlight</span>
+        </div>
+        <p class="category-desc">
+          Plan multi-stop itineraries across Japan and Italy—pairing rich history, scenic landscapes, and local cuisine.
+        </p>
+        <div class="two-image-grid">
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80"
+              alt="Traditional streets and pagoda view in Kyoto, Japan"
+            />
+            <figcaption>
+              <strong>Japan — Culture &amp; Rail</strong>
+              <span>Blend historic districts, mountain views, and modern cities.</span>
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80"
+              alt="Colorful cliffside coastal village in Cinque Terre, Italy"
+            />
+            <figcaption>
+              <strong>Italy — Coast &amp; Old World</strong>
+              <span>Explore cliffside towns, piazzas, and regional food traditions.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Wanderly Travel Recommendations. Built for GitHub Pages.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
